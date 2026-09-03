@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <title>Yesssss</title>
+        <link rel="stylesheet" href="{{url_for('static',filename='style.css') }}">
+    </head> 
+    <body>
+        <div class="cartao">
+            <form action="/verificar" method="POST">
+                <h1>login</h1>
+                <label>CPF</label>
+                <input type="text" name="cpf">
+                <label>senha</label>
+                <input type="password" name="senha">
+                <button type="submit">ENTRAR</button>
+
+            </form>
+
+        </div>
+    </body>
+</html>

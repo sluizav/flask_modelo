@@ -1,0 +1,46 @@
+body{
+    background-color:rgb(236, 167, 199);
+}
+
+.cartao{
+    margin:auto;
+    width: 400px;
+    background-color: rgba(255, 0, 76, 0.493);
+    border: 1px solid color pink;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+label{
+    width: 100%;
+}
+
+input{
+    width: : 100%;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid 
+    padding: 7px;
+}
+
+button{
+    background-color: #ff0055;
+    color:pink
+    font: size 20px;
+    border-radius: 10px;
+    border-width: 3px;
+    border: none;
+    padding: 10px;
+    width: 100%;
+     font-size: 18px
+}
+button:hover{
+    background-color: rgb(247, 43, 111);
+    color: rgb(235, 225, 229);
+}
+
+h1{
+    text-align: center;
+}
+
+
