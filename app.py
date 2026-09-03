@@ -11,7 +11,7 @@ def login():
 @app.route("/painel")
 def painel():
     if 'usuario_nome' in session:
-        return render_template("painel.html", usuario_nome=session['usuario_nome'])
+        return render_template("painel.html", usuario_nome=session['usuario_nome'], usuario_cpf=session['usuario_cpf'])
     return redirect('/')
 
 @app.route("/verificar", methods=['POST'])
@@ -23,6 +23,12 @@ def verificar():
 
     if cpf == "12345678910" and senha == "12345678910":
         session['usuario_nome'] = "luiza"
+        session['usuario_cpf'] = cpf
+        return redirect('/painel')
+
+    
+    if cpf == "23456789" and senha == "23456789":
+        session['usuario_nome'] = "mel"
         session['usuario_cpf'] = cpf
         return redirect('/painel')
 
